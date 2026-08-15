@@ -667,7 +667,7 @@ func EvaluateCondition(op string, ruleValue interface{}, fieldValue string) bool
 		if err1 != nil || err2 != nil {
 			return false
 		}
-		return fv > minVal && fv < maxVal
+		return fv >= minVal && fv <= maxVal
 	}
 	return false
 }
